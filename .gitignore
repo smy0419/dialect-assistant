@@ -1,0 +1,29 @@
+.idea/
+.vscode/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+server/dist/
+server/coverage/
+
+# Flutter / Android
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+*.jks
+*.keystore
+key.properties
+
+# Local data and secrets
+infra/.cloudbase/
+infra/generated-invites.json
+

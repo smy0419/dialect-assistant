@@ -1,0 +1,18 @@
+{
+  "$schema": "https://framework-plugins.cloudbase.net/framework-config.json",
+  "envId": "replace-with-cloudbase-env-id",
+  "framework": {
+    "name": "dialect-assistant-beta",
+    "plugins": {
+      "server": {
+        "use": "@cloudbase/framework-plugin-node",
+        "inputs": {
+          "path": "../server",
+          "name": "dialect-assistant-api",
+          "entry": "dist/index.js"
+        }
+      }
+    }
+  }
+}
+
